@@ -23,7 +23,7 @@ metrics:
 
 ## Metamaterial ventricle
 
-Nearly 30% of patients on the heart transplant list die or become too ill for surgery within a year of waiting. An artificial ventricle has to do more than move fluid: it must reproduce the heart's pressure generation, flow regulation and response to load. Architected metamaterials are a promising route because their programmed structure can tune those mechanics in ways a plain elastic shell can't.
+Nearly 30% of patients on the heart transplant list die or become too ill for surgery within a year of waiting. Besides moving fluid, an artificial ventricle has to reproduce how the heart generates pressure, regulates flow and responds to load. Architected metamaterials are a promising route because their programmed structure can tune those mechanics in ways a plain elastic shell can't.
 
 The ventricle starts from a segmented MRI scan of a patient's left ventricle. A rule-based algorithm assigns idealized muscle-fiber orientations (helix angle +60° to −60°), and a procedural texturing method fills the wall with a fiber-like lattice that is rigid along the fibers and flexible across them. The lattice is printed in Formlabs Elastic 50A and cast between two PVA cryogel shells, forming a ventricle cavity and a surrounding actuator cavity. Pulling volume out of the actuator cavity collapses the lattice across the fibers, squeezes the ventricle and ejects fluid, mimicking how cardiac muscle contracts.
 
@@ -31,7 +31,7 @@ The ventricle starts from a segmented MRI scan of a patient's left ventricle. A 
 
 ## Piston pump
 
-My contribution to the project was the pump that drives the ventricle. I designed, built and programmed it.
+I designed, built and programmed the pump that drives the ventricle.
 
 ### Why a piston
 
@@ -71,7 +71,7 @@ We first tried broadband identification: a pseudo-square-wave velocity input, wi
 
 A lumped spring-mass-damper can't capture the ventricle: every lattice cell has its own mass and elasticity, which makes the wall a distributed system with high-order lag and subtle resonances. The data were fit with a multi-input, single-output Hammerstein-Wiener model, a static input nonlinearity, then a linear dynamic block, then a static output nonlinearity. Its inputs are the input flow, its derivative and its integral (the cavity volume). In the identified model, an 11th-order flow term captures structural resonances in the lattice, a 3rd-order rate term captures viscoelastic damping, and a 3rd-order volume term captures how the material stiffens as the cavity fills.
 
-The model was trained on 80% of the recordings. On the held-out 20% it reached a **91% fit**, and it reproduces the ventricle's hysteresis. The area inside that loop is energy lost to friction in the elastomer and viscous losses in the fluid. Residual cross-correlation stayed within the 95% confidence bounds, a sign that the model captures the real input-output dynamics rather than overfitting individual recordings.
+The model was trained on 80% of the recordings. On the held-out 20% it reached a 91% fit, and it reproduces the ventricle's hysteresis. The area inside that loop is energy lost to friction in the elastomer and viscous losses in the fluid. Residual cross-correlation stayed within the 95% confidence bounds, which suggests the model captures the real input-output dynamics and isn't overfitting individual recordings.
 
 ![Model prediction against measured output flow on a validation recording.](model-validation.png)
 ![Hysteresis loop: loading and unloading paths diverge.](hysteresis-loop.png)

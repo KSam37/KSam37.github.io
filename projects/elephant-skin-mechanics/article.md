@@ -1,6 +1,6 @@
 ---
 title: Elephant Skin Mechanics
-summary: Full-field strain measurement of elephant skin with digital image correlation, for insight into soft-tissue mechanics that informs biomimetic materials and robotics.
+summary: Full-field strain measurement of elephant skin with digital image correlation, as reference data for biomimetic materials and soft robotics.
 date: 2023-06
 org: Georgia Tech
 period: "2023"
@@ -19,16 +19,16 @@ wip: true
 
 ## Soft-tissue mechanics
 
-Biological soft tissues solve problems engineered materials struggle with: large reversible deformation, direction-dependent stiffness and toughness, all at once. Elephant skin is an extreme, accessible case. Characterizing how it strains under load gives the Geometry of Materials Lab a reference point for designing programmable, biomimetic materials.
+Biological soft tissues combine properties that engineered materials rarely manage together: large reversible deformation, stiffness that depends on direction, and toughness. Elephant skin is an extreme example that is also practical to study. Measuring how it strains under load gives the Geometry of Materials Lab a reference for designing programmable, biomimetic materials.
 
 ## Digital image correlation
 
-DIC tracks a high-contrast speckle pattern across video frames to reconstruct full-field displacement and strain, with nothing touching the specimen. I prepared specimens, applied speckle patterns, ran tensile tests, and processed the imagery into strain fields.
+Digital image correlation (DIC) tracks a high-contrast speckle pattern across video frames to reconstruct displacement and strain over the whole specimen without touching it. I prepared the specimens, applied the speckle patterns, ran the tensile tests and processed the video into strain fields.
 
-- Compared graphite-coated and speckled specimens to optimize contrast and tracking.
+- Compared graphite-coated and speckled specimens to see which gave better contrast and tracking.
 - Computed E<sub>yy</sub> strain fields (Eulerian and Lagrangian) and displacement maps in MATLAB.
-- Ran cyclic loading to capture the tissue's hysteretic, history-dependent response.
+- Ran cyclic loading to capture the tissue's hysteresis and its dependence on loading history.
 
 ## Results
 
-The strain fields show strong **spatial heterogeneity**. Strain concentrates around wrinkles and structural features instead of spreading uniformly, and the response stiffens and shifts across loading cycles. This is the ground-truth data needed to validate soft-tissue constitutive models.
+Strain is far from uniform across the skin. It concentrates around wrinkles and other structural features, and the response stiffens and shifts from one loading cycle to the next. Soft-tissue constitutive models need measurements like these to be validated against.

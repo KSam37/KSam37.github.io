@@ -16,20 +16,20 @@ wip: true
 
 ## Process, porosity and strength
 
-Metal additive manufacturing trades the predictability of wrought stock for design freedom, but process parameters leave behind internal porosity that drives where and how a part fails. To use AM structurally, you have to connect **process → porosity → mechanical behavior** with real data.
+Metal additive manufacturing gives up the predictability of wrought stock in exchange for design freedom, and the process parameters leave behind internal porosity that controls where and how a part fails. Using AM parts in structures means measuring how the process parameters set the porosity, and how the porosity sets the mechanical behavior.
 
 ## Mechanical characterization
 
-I ran tensile tests on 15-5PH stainless specimens printed across a range of process parameters, capturing full-field deformation with digital image correlation instead of a single extensometer.
+I ran tensile tests on 15-5PH stainless specimens printed across a range of process parameters, and recorded full-field deformation with digital image correlation instead of a single extensometer.
 
 ![Speckled AM tensile specimen.](speckled-specimen.jpg)
 ![Stress-strain curve reconstructed from DIC data.](stress-strain-curve.jpg)
 
 - Reconstructed stress-strain curves and E<sub>yy</sub> strain fields from speckle-tracked video.
-- Extracted modulus, yield and ultimate strength, and compared parameter sets to isolate process effects.
+- Extracted modulus, yield and ultimate strength, and compared parameter sets to isolate the effect of the process.
 
 ![Overlaid responses across the parameter sweep.](parameter-sweep-curves.png "small")
 
 ## Porosity analysis
 
-To explain the scatter, I wrote a MATLAB pipeline that segments pores in cross-sectional micrographs, quantifying size, count and distribution so porosity can be correlated with measured strength and failure location.
+To explain the scatter, I wrote a MATLAB pipeline that segments pores in cross-sectional micrographs and measures their size, count and distribution, so porosity can be compared with the measured strength and failure location.

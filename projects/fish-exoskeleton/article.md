@@ -26,7 +26,7 @@ metrics:
 
 No robot is as efficient, fast and adaptable underwater as a fish, but most of what we know about how fish swim comes from short video clips in lab tanks. Cameras fail in the dark, deep or murky water where fish actually live. Tags give position but are usually anchored through the fin or musculature, and they say little about body motion. Radio signals fade quickly in water, so any onboard system has to store its data locally until the fish is recaptured.
 
-Our capstone team, ExoTic, built a form-fitting exoskeleton for largemouth bass that measures body curvature and motion, logs it, and shows posture in real time with RGB LEDs, without changing how the fish swims. A common rule is that an attachment must weigh less than 5% of the fish's body weight to leave swimming unaffected, and that limit drove every design choice. I led the exoskeleton design and managed the budget.
+Our capstone team, ExoTic, built a form-fitting exoskeleton for largemouth bass that measures body curvature and motion, logs it, and shows posture in real time with RGB LEDs, without changing how the fish swims. A common rule is that an attachment must weigh less than 5% of the fish's body weight to leave swimming unaffected, and that limit drove the design. I led the exoskeleton design and managed the budget.
 
 ## Body-conforming harness
 
@@ -38,7 +38,7 @@ To match the fish's shape, I started from a 3D mesh scan of a largemouth bass. I
 
 Each iteration responded to prototyping and to what the electrical subsystems needed. The microcontroller and SD reader moved to the belly, away from sensitive regions. The LEDs moved to the back for visibility, and the two batteries were balanced on either side near the center of mass.
 
-To choose the material, I printed dog-bone specimens of Formlabs Elastic 50A and Flexible 80A at 1, 1.5 and 2 mm, then flexed and stretched them to simulate the loads on and off the fish. Elastic 50A was more flexible but tore at stress concentrations (3.4 MPa ultimate tensile strength). Flexible 80A was stiffer but far tougher (8.9 MPa). Because the shell is so thin, durability won: **Flexible 80A at 1.5 mm**.
+To choose the material, I printed dog-bone specimens of Formlabs Elastic 50A and Flexible 80A at 1, 1.5 and 2 mm, then flexed and stretched them to simulate the loads on and off the fish. Elastic 50A was more flexible but tore at stress concentrations (3.4 MPa ultimate tensile strength). Flexible 80A was stiffer but far tougher (8.9 MPa). The shell is so thin that durability mattered more, so we chose Flexible 80A at 1.5 mm.
 
 ## Sensing and electronics
 
@@ -52,7 +52,7 @@ Manual bending tests produced a resistance-to-bend-angle calibration, and the re
 
 ![LED colour mapped to curvature across three swimming postures: preparatory, C-start and propulsive.](led-posture-feedback.png "plate")
 
-The development cost was **$236**, compared with an estimated $24,300 for a commercial team once labor is included. The unit manufacturing cost is $101. Built from off-the-shelf parts and open-source code, the system is meant to be something a university lab can make itself.
+The development cost was $236, compared with an estimated $24,300 for a commercial team once labor is included. The unit manufacturing cost is $101. It uses off-the-shelf parts and open-source code, so a university lab can build one itself.
 
 ## Next steps
 

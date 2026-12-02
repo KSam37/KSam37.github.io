@@ -21,26 +21,21 @@ wip: true
 
 ## Inherited design
 
-The inherited steering design worked, but it relied on expensive parts, 3D-printed or complex machined geometry, and unreliable press fits and adhesives. The assignment: take it from "prints on a desktop" to "produces consistently in a shop."
+The steering design we inherited worked, but it relied on expensive parts, 3D-printed or complex machined geometry, and press fits and adhesives that didn't hold reliably. Our job was to redesign it so a shop could make it consistently in a batch.
 
 ![The redesigned steering assembly.](steering-assembly.png "wide")
 
-## DFM principles
+## Design for manufacturing
 
-Across the eight unique components (plate mount, rigid linkage, C-joint, steer bars, bushings, shaft collars, wire and servo) we applied one philosophy:
-
-- **Flatten to 2D.** Complex 3D geometry re-modeled as flat profiles cut on the waterjet and assembled with simple fasteners.
-- **Machine only critical features.** Tolerance and machine time spent on bushing bores and mating faces, not cosmetic surfaces.
-- **Standardize joining.** Bolted connections instead of press fits and adhesives wherever possible.
-- **One material.** Aluminum plate stock for predictable, repeatable machining.
+The steering system has eight unique components: the plate mount, rigid linkage, C-joint, steer bars, bushings, shaft collars, wire and servo. We redesigned them around four rules. Complex 3D geometry became flat profiles, cut on the waterjet and assembled with simple fasteners. Tolerances and machine time went only to the features that need them, the bushing bores and mating faces, and not to cosmetic surfaces. Bolted joints replaced press fits and adhesives wherever possible. And every part is cut from one material, aluminum plate, so the machining is predictable and repeatable.
 
 ## Process planning
 
-Each part got an explicit operation sequence. The plate mount: waterjet the profile and holes, drill the top holes to tolerance, face the back edge on the mill, then drill and tap.
+Each part has an explicit operation sequence. For the plate mount: waterjet the profile and holes, drill the top holes to tolerance, face the back edge on the mill, then drill and tap.
 
 ![A steering part in the vise on the mill.](milling-part.jpg "small")
 
-The C-joint is the showcase part: waterjet profile, face front and back, drill and ream the bushing bore, face the interior surfaces, then press-fit and ream the bushing to final size. Each datum is established before the features that depend on it.
+The C-joint takes the most operations: waterjet the profile, face the front and back, drill and ream the bushing bore, face the interior surfaces, then press in the bushing and ream it to final size. Each datum is set before the features that depend on it.
 
 ![C-joint: waterjet, face, drill and ream, press-fit bushing.](c-joint.png)
 ![Plate mount.](plate-mount-model.png)

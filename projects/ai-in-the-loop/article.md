@@ -1,7 +1,7 @@
 ---
 title: "AI in the Loop Mechanical Design: Engineering When Intelligence Is Cheap"
 summary: "How I use AI agents in mechanical design: a traceable specification sheet at the center, physics models built with AI around it, a second model checking the first, and hardware with the final say."
-lede: "AI will change not only how engineering is performed, but what becomes possible to engineer. This is the design workflow I have built around that shift, in which agents accelerate analysis while specifications, physical reasoning and experimental evidence remain the foundation for decisions."
+lede: "AI will change what is possible to engineer as well as how engineering gets done. This is the design workflow I have built for that shift: agents speed up the analysis, and decisions still rest on specifications, physical reasoning and experimental evidence."
 date: 2026-11
 org: MIT
 period: Fall 2026
@@ -14,55 +14,55 @@ hide_cover: true
 
 <!-- Rewritten November 2026 from Sam's "Engineering in an Age of Abundant Intelligence" draft and the workflow article. Citations are numbered and listed under References. -->
 
-## The Future of Engineering When Intelligence Is Cheap
+## Engineering when intelligence is cheap
 
-In 2023, frontier language models could not reliably add four-digit numbers. By 2025 they had won gold at the International Mathematical Olympiad, and in September 2026 an OpenAI system of roughly 10,000 parallel agents produced, in 88 hours, a resolution of the Navier–Stokes Millennium Prize problem, which mathematicians are now reviewing [1, 2]. Mathematics, like coding, is a wholly verifiable domain, so a model can learn through thousands of rounds of practice against an exact standard. AI research is largely verifiable in the same way, and as models begin to automate it, each generation helps build the next. This feedback loop, known as recursive self-improvement, means that even if current systems cannot produce meaningful scientific and engineering work, the systems they help create plausibly will. This idea is developed more fully in Dwarkesh Patel's recent essay titled "The avalanche that hit math is coming for AI development" [1].
+In 2023, frontier language models could not reliably add four-digit numbers. By 2025 they had won gold at the International Mathematical Olympiad, and in September 2026 an OpenAI system of roughly 10,000 parallel agents produced, in 88 hours, a resolution of the Navier–Stokes Millennium Prize problem, which mathematicians are now reviewing [1, 2]. Mathematics, like coding, can be checked exactly, so a model can practice against it thousands of times and learn from every attempt. Most AI research can be checked the same way. As models start to automate that research, each generation helps build the next, a feedback loop called recursive self-improvement. Even if today's systems can't do meaningful scientific and engineering work, the systems they help build plausibly will. Dwarkesh Patel makes this argument at length in his essay "The avalanche that hit math is coming for AI development" [1].
 
-The objections usually raised against AI in engineering, that it cannot reason spatially, invents numbers, or lacks judgment, sound much like those raised against AI in mathematics a few years ago. The computational core of engineering, including CAD, first-order analysis, finite element modeling and code, is likely to follow a similar trajectory.
+The usual objections to AI in engineering are that it can't reason spatially, it makes up numbers, and it lacks judgment. People said much the same about AI in mathematics a few years ago. The computational core of engineering, meaning CAD, first-order analysis, finite element modeling and code, will likely follow the same path.
 
-The accelerating capabilities of AI therefore change not only how engineering is performed, but what becomes possible to engineer. Breakthroughs in materials, energy, electronics and manufacturing will spread across disciplines. Take, for instance, the possibility of a practical room-temperature superconductor. This one breakthrough alone would propagate a wave that fundamentally changes what is possible with modern electronics, and would require every product involving motors, power transmission, medical imaging or fusion reactors to go back to the drawing board. The consequences are combinatorial, with progress in one domain creating opportunities in many others.
+Better AI will also change what is possible to engineer. Breakthroughs in materials, energy, electronics and manufacturing spread across disciplines. A practical room-temperature superconductor, for example, would send every product built around motors, power transmission, medical imaging or fusion reactors back to the drawing board. Progress in one field opens problems in many others, so the effects compound.
 
-Commoditized intelligence will not eliminate all the challenges of engineering, but it will change the bottlenecks. Work that can only be verified in the physical world will be the slowest to automate. Closing that loop autonomously requires capable robots, and robotics is itself a hardware problem bound by the same constraints. As generating solutions becomes inexpensive, the central challenges move toward formulating meaningful problems, managing physical constraints, and verifying theoretical solutions.
+Cheap intelligence won't remove the hard parts of engineering. It moves them. Work that can only be verified in the physical world will be the slowest to automate, because closing that loop without a person needs capable robots, and robotics is a hardware problem with the same constraints. Once generating solutions is cheap, the hard parts are choosing problems worth solving, managing physical constraints, and checking theoretical solutions against reality.
 
-The engineer's role may therefore evolve from executing technical tasks toward directing increasingly powerful computational tools. Fundamental engineering principles remain important, not because humans will perform calculations better than the AI, but because those principles provide the framework for defining constraints, evaluating tradeoffs, designing the experiments that test a model, and interpreting the evidence that comes back.
+So the engineer's job may shift from carrying out technical tasks toward directing increasingly powerful computational tools. Engineering fundamentals still matter, because they are how you define constraints, weigh tradeoffs, design the experiments that test a model, and interpret the evidence that comes back.
 
-The objective of my AI-in-the-loop design methodology is to explore this relationship between human judgment and machine intelligence in practice. While we aren't yet in a place where AI is fully capable of replacing engineers for computational work, the tools that exist are already extremely powerful if wielded correctly. As these tools continue to evolve, so will this framework, acting as a force multiplier for both the AI and me.
+My AI-in-the-loop design method is how I work out that split between my judgment and the machine's in practice. AI can't yet replace an engineer for computational work, but the tools that exist today are already very powerful when used carefully. The framework will keep changing as they do.
 
-## An AI in the Loop Mechanical Design Workflow
+## The workflow
 
-This mechanical design workflow is intended to take an initial concept to the stage of a working prototype. The main benefit and challenge of a powerful AI agent is that it can write so much code and perform so many calculations that it becomes a monumental task just to verify the product. The key to a successful framework, then, is to make verification as easy and traceable as possible. I've developed this workflow over the last few years of experimenting with AI tools, and refined it in Professor Alex Slocum's precision product design class at MIT [3].
+This workflow takes an initial concept to a working prototype. A capable AI agent can write so much code and run so many calculations that checking its output becomes most of the job, so the workflow is built to make verification as easy and traceable as possible. I developed it over the last few years of working with AI tools and refined it in Professor Alex Slocum's precision product design class at MIT [3].
 
 ![The workflow as loops around the design specification. The model loop is fast and runs constantly, the cross-review loop runs on request, and the hardware loop is the slowest and the only one that validates anything.](nested-loops.png "wide")
 
-### Requirements
+## Requirements
 
-Every project starts as a conversation. Before anything is calculated, I use the AI to argue with me about what the system has to do and what constrains it, starting broad and challenging my assumptions. From there we look for prior art in papers, commercial products and patents.
+Every project starts as a conversation. Before calculating anything, I have the AI argue with me about what the system has to do and what constrains it. We start broad, and it pushes back on my assumptions. Then we look for prior art in papers, commercial products and patents.
 
 ## The specification sheet
 
-The center of the workflow is a design specifications spreadsheet that works as a numerical twin of the design: geometry, loads and material properties come from requirements and constraints and flow into live calculations stored in the sheet.
+At the center of the workflow is a design specification spreadsheet that works as a numerical twin of the design. Geometry, loads and material properties come from the requirements and constraints and feed live calculations in the sheet.
 
 ![An excerpt from a design specification sheet.](spec-sheet.png "wide")
 
-Inputs are black and carry a source, which can be a datasheet, a requirement, or the reason I chose the value. Derived values are red, and beside each one Excel's FORMULATEXT function prints the formula that produced it, so the calculation can be read without clicking into a cell. Most values also carry an uncertainty, drawn from a separate sheet that budgets the error from fabrication, assembly, purchased parts and measurement. PASS/FAIL checks are integrated throughout the sheet so that key requirements can be verified at a glance.
+Inputs are black and carry a source: a datasheet, a requirement, or the reason I chose the value. Derived values are red, and next to each one Excel's FORMULATEXT function prints the formula behind it, so you can read the calculation without clicking into the cell. Most values also carry an uncertainty from a separate sheet that budgets error from fabrication, assembly, purchased parts and measurement. PASS/FAIL checks run through the sheet, so I can see at a glance whether the key requirements hold.
 
 ## Physics models
 
-Once the requirements and constraints are in the sheet, the AI and I build the physics models together. I identify the dominant effects and choose the approach, the AI drafts the derivations and calculations, and I check each result against limiting cases and physical intuition before it enters the sheet. Complex models that would take hours to derive by hand take minutes. Rather than committing early to one concept, several can be modeled against the same constraints and compared on equal footing. Upstream values can be easily changed and have their effects propagate throughout the design, allowing for rapid early iteration.
+With the requirements and constraints in the sheet, the AI and I build the physics models together. I pick out the dominant effects and choose the approach, the AI drafts the derivations and calculations, and I check each result against limiting cases and physical intuition before it goes into the sheet. Models that would take hours to derive by hand take minutes, so I can model several concepts against the same constraints and compare them fairly instead of committing to one early. Changing an upstream value updates everything downstream, which makes early iteration fast.
 
-Excel is enough for most first-order models, but when a model outgrows it I move to Python, preferably Jupyter notebooks, which keep track of equations, assumptions and code. Calculations that generalize, such as a bolted joint, a shaft fit or a motor sizing, go into a verified toolkit once they have been checked, so each project starts further along than the last.
+Excel handles most first-order models. When a model outgrows it I move to Python, usually a Jupyter notebook, which keeps the equations, assumptions and code in one place. Once a calculation that generalizes, such as a bolted joint, a shaft fit or a motor sizing, has been checked, it goes into a verified toolkit, so each project starts further along than the last.
 
 ## Cross-review
 
-The output of a single AI model is inherently low confidence without verification. Manual verification, however, can be extremely labor intensive and not without its own errors if the AI has just output 5,000 lines of code. Using a second model to peer review the work of the first with its own independent verification can help increase the confidence of the results and speed up verification. At the current level, this regularly catches errors that are subtle enough to go undetected at first glance.
+Output from a single AI model is low confidence until it has been checked. Checking 5,000 lines of new code by hand is slow, and the person checking makes mistakes too. So I have a second model review the first model's work with its own independent checks. It speeds up verification and regularly catches errors subtle enough to get past a first read.
 
 ## Outlook
 
 ![A speculative division of work between an engineer and AI agents around the design specification. Solid boxes are part of my workflow today; dashed boxes are where I expect agents to arrive.](agentic-workflow.png "wide")
 
-In the near future the work of an engineer will look dramatically different from the past. Teams of agents will perform the primary computational execution, while the engineer frames each problem, sets constraints, and checks results before moving into fabrication and testing. The more work is delegated, the more important it becomes to audit efficiently, which is where this particular framework becomes helpful.
+I expect an engineer's work to look very different soon. Teams of agents will do most of the computation, and the engineer will frame each problem, set the constraints, and check the results before moving into fabrication and testing. The more work is delegated, the more it matters to audit it efficiently, and that is what this framework is for.
 
-Intelligence is becoming cheap, but building in the physical world is not. As progress in verifiable domains compounds through recursive self-improvement, breakthroughs in materials, energy and electronics will arrive faster than they can be built into products. That work is bounded by experiments, manufacturing, and systems integration, which is where engineering judgment grounded in fundamentals will matter most.
+Intelligence is getting cheap, but building in the physical world is still slow and expensive. As progress in verifiable fields compounds, breakthroughs in materials, energy and electronics will arrive faster than anyone can build them into products. That work is limited by experiments, manufacturing and systems integration, and that is where engineering judgment grounded in fundamentals will count most.
 
 ## References
 
