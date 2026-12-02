@@ -8,8 +8,8 @@ role: Undergraduate researcher
 team: Hu Laboratory for Biolocomotion
 tools: [Digital image correlation, Basler machine-vision camera, Cyclic tensile testing, MATLAB]
 tags: [Mechanics]
-cover: elephant-dic-strain.png
-hide_cover: true
+cover: fold-unfolding.gif
+cover_caption: Local axial strain in a folded knit specimen as it is pulled, with the strain profile along its length below. The flat panels between the folds stretch about 25%; the fold lines stay near 10%.
 wip: true
 ---
 
@@ -34,6 +34,6 @@ The response also depends on loading history. After unloading, both specimens ke
 
 I tested one specimen of each type, so these are observations rather than a statistical comparison.
 
-The DIC strain fields show why the texture matters. Strain doesn't spread evenly across the skin: it gathers in horizontal bands that follow the wrinkles, and by the time the median strain reaches 16%, the bands are near 30%.
+<!-- Check: the Graphite Test 3 frames show a knit fabric specimen with horizontal folds, not skin. Say what it was (a skin analog? which fabric and fold geometry?). -->
 
-![Lagrangian Eyy strain on the reference frame at three stages of one tensile test, replotted from the original Ncorr DIC data. Gray specks are points where the correlation was lost.](elephant-dic-strain.png "wide")
+The DIC test at the top of this page is on a knit fabric specimen with horizontal folds, speckled with graphite. The strain doesn't spread evenly along it. As it stretches, the flat panels between the folds take most of the strain, about 25% by the end of the test, while the fold lines stay near 10%.
