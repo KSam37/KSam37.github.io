@@ -17,7 +17,7 @@ wip: true
 
 ## Scan speed and strength
 
-Additively manufactured metal parts are only as good as the process parameters that built them. Scan too fast and the laser doesn't fully melt each layer into the one below; scan too slow and it puts in more energy than the melt pool needs. Both leave porosity behind, and porosity sets where and how a part fails. I measured that trade-off for 15-5PH stainless steel, printed at a fixed 200 W laser power and four scan speeds from 400 to 2200 mm/s.
+Additively manufactured metal parts are only as good as the process parameters that built them. Scan too fast and the laser doesn't fully melt each layer into the one below; scan too slow and it puts in more energy than the melt pool needs. Both leave porosity behind, and porosity sets where and how a part fails. I measured that trade-off for 15-5PH stainless steel, printed at a fixed 200 W laser power and four scan speeds from 400 to 2200 mm/s. This was my first research project, as a freshman, and the first time I wrote code to analyze experimental data.
 
 ## Tensile testing with DIC
 
