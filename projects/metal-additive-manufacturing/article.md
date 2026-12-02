@@ -8,7 +8,9 @@ role: Undergraduate researcher
 team: Laboratory for Advanced Materials and Additive Manufacturing, UCF
 tools: [Tensile testing, Digital image correlation, MATLAB image analysis]
 tags: [Manufacturing, Mechanics]
-cover: dic-strain-field.jpg
+cover: necking-strain-field.png
+cover_style: bleed
+cover_caption: Local axial strain in an 800 mm/s bar just before fracture. Away from the neck the bar has stretched about 8%; inside it, the strain passes 100%.
 wip: true
 ---
 
@@ -21,7 +23,7 @@ Additively manufactured metal parts are only as good as the process parameters t
 
 ## Tensile testing with DIC
 
-I tested three flat tensile bars per scan speed, twelve in all, each with a 25 mm gauge length and a section of about 6 × 6 mm. Instead of a clip-on extensometer, I measured strain with digital image correlation: each bar was speckled, filmed during the test, and its E<sub>yy</sub> strain field reconstructed from the video. From the stress-strain curves I extracted elastic modulus, yield strength, ultimate tensile strength and strain at failure.
+I tested three flat tensile bars per scan speed, twelve in all, each with a 25 mm gauge length and a section of about 6 × 6 mm. Instead of a clip-on extensometer, I measured strain with digital image correlation: each bar was speckled, filmed during the test, and its E<sub>yy</sub> strain field reconstructed from the video. From the stress-strain curves I extracted elastic modulus, yield strength, ultimate tensile strength and strain at failure. The strain field at the top of this page is a fresh pass over the original speckle frames of one 800 mm/s bar, tracked in Python with pyramidal optical flow.
 
 ![A speckled tensile bar, rotated to horizontal. DIC tracks this pattern frame to frame to measure strain across the gauge section.](speckled-specimen.jpg)
 
