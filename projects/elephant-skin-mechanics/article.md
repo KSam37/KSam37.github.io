@@ -8,8 +8,8 @@ role: Undergraduate researcher
 team: Hu Laboratory for Biolocomotion
 tools: [Digital image correlation, Basler machine-vision camera, Cyclic tensile testing, MATLAB]
 tags: [Mechanics]
-cover: dic-strain-field.gif
-cover_caption: Eyy engineering strain field evolving through a loading cycle (Eulerian frame).
+cover: elephant-dic-strain.png
+hide_cover: true
 wip: true
 ---
 
@@ -28,8 +28,12 @@ I loaded skin specimens in cyclic tension and measured strain optically with dig
 
 Both regions show the J-shaped curve typical of soft tissue: compliant at first, then stiffening sharply as the fibers in the skin straighten and take up load. The fold is stiffer early on. On first loading it carries 132 kPa at 5% strain, about twice the 67 kPa of the wrinkled region, and it reaches 300 kPa at 8.8% strain against 9.8%.
 
-![Cyclic tension of a specimen from a fold and one from a wrinkled region. On first loading the fold carries about twice the stress at 5% strain; both keep about 4% strain after unloading, and the second cycle follows a steeper path.](fold-vs-wrinkle-cycles.png "plate")
+![Cyclic tension of a specimen from a fold and one from a wrinkled region. On first loading the fold carries about twice the stress at 5% strain; both keep about 4% strain after unloading, and the second cycle follows a steeper path.](fold-vs-wrinkle-cycles.png "wide")
 
-The response also depends on loading history. After unloading, both specimens keep roughly 4% residual strain, and the second cycle follows a steeper, shifted path, the preconditioning behavior seen in other soft tissues. The DIC strain fields show strain concentrating around wrinkles and folds instead of spreading evenly across the surface.
+The response also depends on loading history. After unloading, both specimens keep roughly 4% residual strain, and the second cycle follows a steeper, shifted path, the preconditioning behavior seen in other soft tissues.
 
 I tested one specimen of each type, so these are observations rather than a statistical comparison.
+
+The DIC strain fields show why the texture matters. Strain doesn't spread evenly across the skin: it gathers in horizontal bands that follow the wrinkles, and by the time the median strain reaches 16%, the bands are near 30%.
+
+![Lagrangian Eyy strain on the reference frame at three stages of one tensile test, replotted from the original Ncorr DIC data. Gray specks are points where the correlation was lost.](elephant-dic-strain.png "wide")
