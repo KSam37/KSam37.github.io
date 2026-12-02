@@ -35,4 +35,8 @@ Density tracks the same trend. The 400 mm/s bars measured 92.96% dense against 9
 
 ## Porosity analysis
 
-To connect the scatter to porosity directly, I wrote a MATLAB pipeline for cross-sectional micrographs. It thresholds each grayscale image, reports the pore area fraction, labels each pore as a connected region, and plots the distributions of pore area and equivalent diameter, so pore content can be compared with the measured strength and where each bar failed.
+To connect strength to porosity, I wrote a MATLAB program for the cross-section micrographs coming out of the lab. It converts each image to grayscale and thresholds it, so porosity is simply the fraction of dark pixels. It then labels each connected region of dark pixels as a pore, measures its area, and plots the size distribution, using a calibration disk of known diameter to convert pixels to microns.
+
+Rerunning the same steps on one of the original micrographs gives 7.2% porosity across 136 pores. Most pores are only a few pixels across, but the 19 larger than 30 px hold 80% of the pore area, so a handful of large, irregular pores dominate the porosity.
+
+![One of the original micrographs, segmented again with the program's steps (Otsu threshold, connected regions) and colored by equivalent pore diameter. The image's scale wasn't saved, so sizes are in pixels; two touching pores near the center count as one.](pore-analysis.png "wide")
