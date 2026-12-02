@@ -1,34 +1,39 @@
 ---
 title: Elephant Skin Mechanics
-summary: Full-field strain measurement of elephant skin with digital image correlation, for insight into soft-tissue mechanics that informs biomimetic materials and robotics.
-date: 2023-06
+summary: Full-field strain measurement of elephant skin with digital image correlation, as reference data for biomimetic materials and soft robotics.
+date: 2022-03
 org: Georgia Tech
-period: "2023"
+period: "2022"
 role: Undergraduate researcher
 team: Hu Laboratory for Biolocomotion
-tools: [Digital image correlation, Cyclic tensile testing, MATLAB]
+tools: [Digital image correlation, Basler machine-vision camera, Cyclic tensile testing, MATLAB]
 tags: [Mechanics]
-cover: dic-strain-field.gif
-cover_caption: Eyy engineering strain field evolving through a loading cycle (Eulerian frame).
+cover: elephant-dic-strain.png
+hide_cover: true
 wip: true
 ---
 
-<!-- Draft carried over from the old site. Rewrite in your own words.
-     The only usable image is the strain animation. The speckle and specimen
-     photos are tiny (in _unused/). Add higher-resolution images if you have them. -->
+<!-- Updated December 2026 from the Elephant Research folder (Overlaid Curves figures, Graphite Test DIC data).
+     Specimen source, size and test machine aren't in those files; add them if you have them. -->
 
-## Soft-tissue mechanics
+## Elephant skin
 
-Biological soft tissues solve problems engineered materials struggle with: large reversible deformation, direction-dependent stiffness and toughness, all at once. Elephant skin is an extreme, accessible case. Characterizing how it strains under load gives the Geometry of Materials Lab a reference point for designing programmable, biomimetic materials.
+Elephant skin is covered in deep folds and a network of fine wrinkles, and it has to stretch and recover every time the animal moves. In the Hu Lab I measured how folded and wrinkled regions of the skin respond to load, as reference data for biomimetic materials and soft robots that need large, reversible deformation.
 
-## Digital image correlation
+## Method
 
-DIC tracks a high-contrast speckle pattern across video frames to reconstruct full-field displacement and strain, with nothing touching the specimen. I prepared specimens, applied speckle patterns, ran tensile tests, and processed the imagery into strain fields.
-
-- Compared graphite-coated and speckled specimens to optimize contrast and tracking.
-- Computed E<sub>yy</sub> strain fields (Eulerian and Lagrangian) and displacement maps in MATLAB.
-- Ran cyclic loading to capture the tissue's hysteretic, history-dependent response.
+I loaded skin specimens in cyclic tension and measured strain optically with digital image correlation (DIC). DIC tracks a high-contrast pattern on the surface from frame to frame and reconstructs displacement and strain over the whole specimen, without anything touching it. I compared a plain graphite coating with a speckled graphite pattern to see which gave the correlation better contrast to track, filmed the tests on a monochrome Basler machine-vision camera, and computed E<sub>yy</sub> strain fields (Eulerian and Lagrangian), displacement maps and stress-strain curves in MATLAB.
 
 ## Results
 
-The strain fields show strong **spatial heterogeneity**. Strain concentrates around wrinkles and structural features instead of spreading uniformly, and the response stiffens and shifts across loading cycles. This is the ground-truth data needed to validate soft-tissue constitutive models.
+Both regions show the J-shaped curve typical of soft tissue: compliant at first, then stiffening sharply as the fibers in the skin straighten and take up load. The fold is stiffer early on. On first loading it carries 132 kPa at 5% strain, about twice the 67 kPa of the wrinkled region, and it reaches 300 kPa at 8.8% strain against 9.8%.
+
+![Cyclic tension of a specimen from a fold and one from a wrinkled region. On first loading the fold carries about twice the stress at 5% strain; both keep about 4% strain after unloading, and the second cycle follows a steeper path.](fold-vs-wrinkle-cycles.png "wide")
+
+The response also depends on loading history. After unloading, both specimens keep roughly 4% residual strain, and the second cycle follows a steeper, shifted path, the preconditioning behavior seen in other soft tissues.
+
+I tested one specimen of each type, so these are observations rather than a statistical comparison.
+
+The DIC strain fields show why the texture matters. Strain doesn't spread evenly across the skin: it gathers in horizontal bands that follow the wrinkles, and by the time the median strain reaches 16%, the bands are near 30%.
+
+![Lagrangian Eyy strain on the reference frame at three stages of one tensile test, replotted from the original Ncorr DIC data. Gray specks are points where the correlation was lost.](elephant-dic-strain.png "wide")

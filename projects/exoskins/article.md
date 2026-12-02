@@ -28,7 +28,7 @@ metrics:
 
 ## Knit as a programmable material
 
-Knee problems are common. There are nearly 200,000 ACL injuries a year in the US, and the lifetime risk of symptomatic knee osteoarthritis may be as high as 45%. Off-the-shelf braces use a one-size-fits-most design: elastomer or neoprene that stretches over many legs and compresses them all uniformly. Poor fit, discomfort, bulk and cost are among the main reasons people stop wearing them.
+Knee problems are common: there are nearly 200,000 ACL injuries a year in the US, and the lifetime risk of symptomatic knee osteoarthritis may be as high as 45%. Off-the-shelf braces use a one-size-fits-most design: elastomer or neoprene that stretches over many legs and compresses them all uniformly. Poor fit, discomfort, bulk and cost are among the main reasons people stop wearing them.
 
 ExoSkins are a class of unpowered, garment-like exoskeletons designed around a user's joint. In this work they are made only from knitted fabric, using a nearly inextensible acrylic yarn, so all of the mechanics come from stitch geometry. Combining the two basic stitches, knit and purl, gives four fabrics with very different anisotropic properties: stockinette, garter, rib and seed. An industrial knitting machine can place them anywhere in a seamless garment.
 
@@ -38,7 +38,7 @@ ExoSkins are a class of unpowered, garment-like exoskeletons designed around a u
 
 ## Swatch mechanics
 
-Uniaxial tension tests on fabric swatches showed the contrast. The knits are strongly anisotropic and stiffen sharply once the yarn goes taut, while the commercial brace materials behave almost the same in both directions. Around the leg, the commercial materials were more than four times stiffer than stockinette and garter, and an order of magnitude stiffer than rib and seed, so knits are easier to pull on and squeeze the leg less. Along the leg, the direction that resists knee bending, the two groups cover a similar range.
+Uniaxial tension tests on fabric swatches showed how differently the two behave. The knits are strongly anisotropic and stiffen sharply once the yarn goes taut, while the commercial brace materials behave almost the same in both directions. Around the leg, the commercial materials were more than four times stiffer than stockinette and garter, and an order of magnitude stiffer than rib and seed, so knits are easier to pull on and squeeze the leg less. Along the leg, the direction that resists knee bending, the two groups cover a similar range.
 
 ![Commercial orthoses and the four knitted fabrics (black: knit stitch, grey: purl), with their stress-strain responses along both axes.](swatch-tension-tests.jpg "plate")
 

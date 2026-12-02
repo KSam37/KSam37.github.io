@@ -23,7 +23,7 @@ metrics:
 
 ## Compartment syndrome
 
-Acute compartment syndrome is an orthopedic emergency. After a fracture, burn or penetrating wound, bleeding and swelling raise the pressure inside a muscle's fascial compartment. The fascia can't expand, so within minutes to hours the pressure collapses the blood vessels and the tissue starts to die. It follows about 2.7% of tibial fractures, the most common single cause.
+Acute compartment syndrome is an orthopedic emergency. After a fracture, burn or penetrating wound, bleeding and swelling raise the pressure inside a muscle's fascial compartment. The fascia can't expand, so within minutes to hours the pressure collapses the blood vessels and the tissue starts to die. Tibial fractures are the most common single cause, and about 2.7% of them lead to it.
 
 Normal compartment pressure is around 10 mmHg. Above 30 mmHg the standard treatment is an emergency fasciotomy, which leaves large scars and carries a high risk of infection. The first sign is usually pain out of proportion to the injury, which a nerve block can hide, so a diagnostic tool has to resist both false positives and false negatives.
 
@@ -66,7 +66,7 @@ Both setups tracked the theoretical pressure closely (R² = 0.9995 for the needl
 
 ## Open hardware
 
-The case CAD, ESP32 firmware and iOS app are released under a CC BY-NC license, so anyone can build the device from the bill of materials. Beyond clinical use, it is meant as a research platform: a cheap, reproducible way to record compartment pressure in experimental models and field studies, and a source of ground-truth data for validating non-invasive detection methods such as near-infrared spectroscopy, surface strain sensing and biomarkers.
+The case CAD, ESP32 firmware and iOS app are released under a CC BY-NC license, so anyone can build the device from the bill of materials. It is also meant as a research tool: a cheap, reproducible way to record compartment pressure in experimental models and field studies, and a reference measurement for testing non-invasive detection methods such as near-infrared spectroscopy, surface strain sensing and biomarkers.
 
 ## Next steps
 
