@@ -1,5 +1,5 @@
 ---
-title: "AI in the Loop Mechanical Design: Engineering When Intelligence Is Cheap"
+title: AI in the Loop Mechanical Design
 summary: "How I use AI agents in mechanical design: a traceable specification sheet at the center, physics models built with AI around it, a second model checking the first, and hardware with the final say."
 lede: "AI will change what is possible to engineer as well as how engineering gets done. This is the design workflow I have built for that shift: agents speed up the analysis, and decisions still rest on specifications, physical reasoning and experimental evidence."
 date: 2026-11
