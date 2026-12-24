@@ -10,7 +10,6 @@ tools: [Tensile testing, Digital image correlation, MATLAB image analysis]
 tags: [Manufacturing, Mechanics]
 cover: strain-necking.gif
 cover_caption: Local axial strain in an 800 mm/s bar from first load to fracture, with its stress-strain curve below and the other eleven bars in gray. Away from the neck the bar stretches about 8%; inside it, the strain passes 100%.
-wip: true
 ---
 
 <!-- Updated December 2026 from Projects/Additive Manufacturing (Mechanical Properties.xlsx, overlaid .fig plots, pore-analysis script).

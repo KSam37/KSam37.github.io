@@ -10,7 +10,6 @@ tools: [Digital image correlation, Ncorr, Basler machine-vision camera, Cyclic t
 tags: [Mechanics]
 cover: fold-unfolding.gif
 cover_caption: Local axial strain in a folded knit specimen as it is pulled, with the strain profile along its length below. The flat panels between the folds stretch about 25%; the fold lines stay near 10%.
-wip: true
 ---
 
 <!-- Updated December 2026 from the Elephant Research folder (Overlaid Curves figures, Graphite Test 3 and Wrinkle Trial 3 data).

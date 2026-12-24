@@ -4,7 +4,6 @@ summary: A benchtop platform for identifying the pressure and flow dynamics of a
 date: 2026-05
 org: MIT
 period: Spring 2026
-wip: true
 role: Piston pump design & build
 team: S. Kirschner, A. Mobius, D. Quevedo-Moreno, I. Sperandio. MIT 2.131 Advanced Instrumentation & Measurement
 tools: [iSV57T servo, SFU1605 ball screw, PendoTECH pressure, Sensirion & ES Systems flow, Arduino, MATLAB]
