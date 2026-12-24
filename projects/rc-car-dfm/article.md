@@ -1,5 +1,5 @@
 ---
-title: Manufacturing at Scale of an RC Car
+title: Manufacturing an RC Car at Scale
 summary: Re-engineering an RC car steering system for batch production. 3D geometries flattened into waterjet-cut aluminum profiles, with tight tolerances only where the mechanism needs them.
 date: 2025-12
 org: MIT
